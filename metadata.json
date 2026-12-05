@@ -1,0 +1,6 @@
+{
+  "name": "SUVIDHA — Unified Public Service & Accessibility Platform",
+  "description": "Disability-first public service queue, appointment, and multilingual RAG assistant platform for Bengaluru civic services.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
